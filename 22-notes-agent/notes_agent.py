@@ -17,7 +17,7 @@ CITE_ASK = ROOT / "20-cite-sources" / "cite_ask.py"
 API_URL = "https://api.grok.com/v1/responses"
 MODEL = "grok-4.7"
 MAX_STEPS = 5
-SKIP_PREFIXES = ("19-", "20-", "21-", "22-", "23-", "24-", "25-", "26-", "27-", "28-", "29-", "30-")
+SKIP_PREFIXES = ("19-", "20-", "21-", "22-", "23-", "24-", "25-", "26-", "27-", "28-", "29-", "30-", "31-", "32-", "33-", "34-", "35-", "36-")
 
 TOOLS = [
     {
